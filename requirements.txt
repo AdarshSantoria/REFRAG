@@ -1,0 +1,30 @@
+# Core dependencies
+torch==2.0.1
+transformers==4.31.0
+tokenizers==0.13.3
+sentencepiece==0.1.99
+
+# Data processing
+datasets==2.12.0  # Using older version for compatibility
+numpy==1.24.3
+scikit-learn==1.3.0
+pandas==2.0.3
+pyarrow==11.0.0  # Added specific version for compatibility
+
+# Training and optimization
+wandb==0.15.5
+tqdm==4.65.0
+evaluate==0.4.0
+
+# Retrieval and indexing
+faiss-cpu==1.7.4  # Use faiss-gpu for GPU support
+
+# Testing and development
+pytest==7.4.0
+pytest-cov==4.1.0
+black==23.7.0
+isort==5.12.0
+
+# Numerical stability
+torch-optimizer==0.3.0  # Additional optimizers
+einops==0.6.1  # Better tensor operations
